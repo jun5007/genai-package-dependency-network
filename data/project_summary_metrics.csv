@@ -1,0 +1,12 @@
+﻿metric,value
+package_count,50
+category_count,5
+snapshot_count,5
+dependency_edge_count,4509
+code_structure_records,72922
+code_structure_sample_rows,500
+code_structure_sample_package_count,1
+code_structure_sample_package,openai
+model_result_rows,1190
+representative_code_packages,10
+representative_code_packages_scope,full_local_analysis

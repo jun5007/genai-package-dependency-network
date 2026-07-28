@@ -1,0 +1,34 @@
+# Local collection workspaces and upstream distributions
+raw/
+downloads/
+artifacts/
+dist/
+*.db
+*.sqlite
+*.sqlite3
+*.whl
+*.tar.gz
+*.zip
+
+# Team documents and presentation artifacts
+*.ppt
+*.pptx
+*.pdf
+*.doc
+*.docx
+*.hwp
+
+# Local environments and caches
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
