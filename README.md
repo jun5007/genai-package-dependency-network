@@ -26,7 +26,7 @@ The project explored four questions:
 - Structural data: selected package distributions available through PyPI, parsed for file, import, and symbol structure
 - Public snapshot date: **2026-06-16**
 
-Project documents describe collection through the official PyPI metadata API. The public tables contain PyPI project URLs and metadata fields. The collection code is not public, so the exact endpoint sequence and complete acquisition pipeline cannot be reproduced from this folder alone. The files do not contain download counts or package-usage statistics.
+Project documents describe collection through the official PyPI metadata API. The public tables contain PyPI project URLs and metadata fields. The original collection and cleaning code is not public, so the exact endpoint sequence and complete acquisition pipeline cannot be reproduced from this folder alone. The public results-analysis Notebook does not make network requests. The files do not contain download counts or package-usage statistics.
 
 ## Data Scope
 
@@ -63,24 +63,36 @@ Project documents describe collection through the official PyPI metadata API. Th
 | Standalone repository | Available |
 | Cleaned CSV and metrics files | Public in `data/` |
 | Documentation | Public in `docs/` and this README |
-| Collection, cleaning, and network source code | Not present |
-| Notebook | Not present |
+| Collection and cleaning source code | Not present |
+| Public results-analysis code | [`notebooks/01_public_results_analysis.ipynb`](./notebooks/01_public_results_analysis.ipynb) |
+| Notebook status | `PORTFOLIO_REFACTORED_VERSION` |
 | Project type | Team Project |
 
-This repository preserves the same cleaned outputs and documentation that were
-already public in the portfolio-site subfolder. No previously private team
-code, raw data, presentation, proposal, or feedback document was added.
+The user approved publication of the reviewed project code on 2026-07-29. The
+public Notebook is a newly organized, public-data-only derivative of the
+reviewed team analysis flow. It is not the historical submission, presentation,
+or final team Notebook. Raw data, collection workspaces, package archives,
+large local tables, private presentation decks or PDFs, proposals, and feedback
+documents remain excluded. The already-public plain-text presentation script
+remains available under `docs/`.
 
 ## Reproducibility
 
-**Code Not Public / Independent Reproduction Is Limited**
+`PORTFOLIO_REFACTORED_VERSION` · `PUBLIC_OUTPUTS_CLEAN_RUN_VERIFIED` · `FULL_COLLECTION_PIPELINE_NOT_PUBLIC`
 
-The public files support inspection of cleaned outputs and the examples in the data usage guide. No analysis source file (`.py`, `.ipynb`, `.r`, `.Rmd`, `.qmd`, `.js`, or `.ts`) is present in this folder. The original collection, cleaning, and network-generation source code is not included, so the complete pipeline cannot be regenerated end to end.
+The public Notebook clean-runs against the six CSV files already tracked in
+`data/` and reproduces selected schema checks, coverage summaries, dependency
+graph construction, and visual inspection of published centrality and
+structural-similarity results. The original collection, cleaning, full
+code-structure parsing, and historical presentation pipelines are not included,
+so the complete project cannot be regenerated end to end.
 
 ## Public Files
 
 ```text
 data/
+  README.md
+  README.ko.md
   project_summary_metrics.csv
   project_metrics.json
   final_data_01_package_profile.csv
@@ -92,16 +104,21 @@ data/
 docs/
   master_data_usage_guide.md
   presentation_script.md
+
+notebooks/
+  01_public_results_analysis.ipynb
+
+requirements.txt
 ```
 
 ## Large Local Artifacts
 
-The full analysis workspace also contains a 72,922-row code-structure table, a SQLite database, downloaded distributions, and presentation artifacts. They are intentionally excluded from this public folder. The five public CSV files and JSON/CSV metrics support the examples in the [data usage guide](./docs/master_data_usage_guide.md); no local database or absolute path is required.
+The full analysis workspace also contains a 72,922-row code-structure table, a SQLite database, downloaded distributions, and private presentation decks or PDFs. They are intentionally excluded from this public folder. The already-public plain-text presentation script remains under `docs/`. The five public CSV files and JSON/CSV metrics support the examples in the [data usage guide](./docs/master_data_usage_guide.md); no local database or absolute path is required.
 
 ## Improvement Direction
 
-- Publish the collection, cleaning, and network-analysis pipeline after ownership and sharing permission are confirmed.
-- Add a notebook or executable script with fixed dependencies and input/output definitions.
+- Consider publishing collection and cleaning code only after ownership, source terms, and sharing permission are separately confirmed.
+- Preserve collection timestamps, parser versions, and edge-layer definitions in any future data refresh.
 - Add visible color chips to the network legend and keep node and edge color rules consistent across graphs and presentation materials.
 - Add chart captions explaining package-category node colors and dependency edges.
 
@@ -109,13 +126,15 @@ The full analysis workspace also contains a 72,922-row code-structure table, a S
 
 Local absolute paths were removed before public release. Relative paths in the code-structure sample identify files inside the original collection workspace and are retained only as record context.
 
-Package metadata and structural records originate from distributions available through PyPI. Each upstream package retains its own license; this repository does not relicense upstream source code. The public sample contains paths, imports, and symbol names rather than source-code bodies.
+Package metadata and structural records originate from distributions available through PyPI. Each upstream package retains its own license; this repository does not relicense upstream source code. The public 500-row sample contains relative paths and import-related metadata rather than source-code bodies.
 
 This folder does not contain a project-level `LICENSE` or `DATA_LICENSE.md`. The package metadata license field is incomplete for some upstream packages and must not be treated as definitive redistribution permission. Reuse requires a separate review of upstream terms and attribution requirements.
 
 ## Links
 
 - [Public data files](./data/)
+- [Public data dictionary](./data/README.md)
+- [Public results-analysis Notebook](./notebooks/01_public_results_analysis.ipynb)
 - [Public data usage guide](./docs/master_data_usage_guide.md)
 - [Presentation script](./docs/presentation_script.md)
 - [Back to English Profile](https://github.com/jun5007)

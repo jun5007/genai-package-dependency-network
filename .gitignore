@@ -3,6 +3,10 @@ raw/
 downloads/
 artifacts/
 dist/
+data/private/
+data/upstream_distributions/
+data/team_share_bundle.zip
+reports/generated/
 *.db
 *.sqlite
 *.sqlite3
