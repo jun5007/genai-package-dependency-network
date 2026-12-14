@@ -18,7 +18,7 @@ This project examines how Python packages in the generative AI ecosystem depend 
 | What can a reviewer run? | The [public results-analysis Notebook](./notebooks/01_public_results_analysis.ipynb) against the six published CSV files |
 | What was verified? | A clean run of that public Notebook on the published outputs |
 | What is not reproduced? | The original collection, cleaning, full code-structure parsing, and historical team presentation pipeline |
-| Individual contribution | Not yet specified in the public record; this remains a team-project result |
+| Individual contribution | Data collection, analysis-method ideas, code integration, and visualization code and figures; the team presentation was delivered by Yonghyeon Eom |
 
 The [data dictionary](./data/README.md) defines the public tables. Published row counts describe this snapshot, not package adoption or download activity.
 
@@ -58,6 +58,15 @@ Project documents describe collection through the official PyPI metadata API. Th
 - Degree and PageRank centrality analysis
 - Community detection and shared-dependency similarity
 - Representative import and symbol structure extraction
+
+## My Contribution and Team Boundary
+
+- I collected project data and proposed ideas for the dependency-network analysis.
+- I combined useful parts of teammates' implementations with my own work into an integrated analysis codebase.
+- I produced visualization code and figures for the project.
+- Yonghyeon Eom delivered the team presentation. Collection, analysis, and results remain team work; I do not claim to have written every source component alone.
+
+The original integrated collection and analysis code is not in this public repository. The public Notebook is a later, output-focused portfolio refactor, not proof that the historical team pipeline can be rerun end to end.
 
 ## Key Outputs
 
