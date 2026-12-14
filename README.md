@@ -10,6 +10,18 @@
 
 This project examines how Python packages in the generative AI ecosystem depend on one another. It combines PyPI metadata, version snapshots, dependency edges, and representative source-code structure records to describe central packages, dependency communities, and structurally similar alternatives.
 
+## At a Glance
+
+| Question | Evidence in this repository |
+|---|---|
+| What was analyzed? | 50 packages across five fixed snapshots, including 4,509 dependency-edge records |
+| What can a reviewer run? | The [public results-analysis Notebook](./notebooks/01_public_results_analysis.ipynb) against the six published CSV files |
+| What was verified? | A clean run of that public Notebook on the published outputs |
+| What is not reproduced? | The original collection, cleaning, full code-structure parsing, and historical team presentation pipeline |
+| Individual contribution | Not yet specified in the public record; this remains a team-project result |
+
+The [data dictionary](./data/README.md) defines the public tables. Published row counts describe this snapshot, not package adoption or download activity.
+
 ## Problem
 
 The project explored four questions:
