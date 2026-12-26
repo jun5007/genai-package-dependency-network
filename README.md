@@ -2,6 +2,10 @@
 
 # Generative AI Package Dependency Network Analysis
 
+[Portfolio / 포트폴리오](https://jun5007.github.io/ko/) · [GitHub profile](https://github.com/jun5007)
+
+**Quick links / 빠른 탐색:** [Overview](#project-overview) · [Methods](#methods) · [My contribution](#my-contribution-and-team-boundary) · [Reproduction](#reproducibility)
+
 ## Project Overview
 
 - Period: **2026.03–2026.06**
