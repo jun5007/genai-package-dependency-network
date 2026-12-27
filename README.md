@@ -20,7 +20,7 @@ This project examines how Python packages in the generative AI ecosystem depend 
 |---|---|
 | What was analyzed? | 50 packages across five fixed snapshots, including 4,509 dependency-edge records |
 | What can a reviewer run? | The [public results-analysis Notebook](./notebooks/01_public_results_analysis.ipynb) against the six published CSV files |
-| What was verified? | A clean run of that public Notebook on the published outputs |
+| What was verified? | A full run of the Notebook, and PageRank and degrees recomputed from the public edges, matching in all 5 snapshots |
 | What is not reproduced? | The original collection, cleaning, full code-structure parsing, and historical team presentation pipeline |
 | Individual contribution | Data collection, analysis-method ideas, code integration, and visualization code and figures; the team presentation was delivered by Yonghyeon Eom |
 
@@ -85,6 +85,24 @@ flowchart LR
 
 The original integrated collection and analysis code is not in this public repository. The public Notebook is a later, output-focused portfolio refactor, not proof that the historical team pipeline can be rerun end to end.
 
+## Findings
+
+Share of usable seed packages that directly depend on each package. Shares are used because the number of usable packages differs by snapshot.
+
+| Foundation package | End of 2022 (23) | End of 2024 (49) | June 2026 (50) |
+|---|---:|---:|---:|
+| `pydantic` | 17% | 49% | 54% |
+| `typing-extensions` | 17% | 37% | 44% |
+| `httpx` | 9% | 27% | 42% |
+| `numpy` | 39% | 39% | 34% |
+| `requests` | 35% | 27% | 18% |
+
+- Shared foundations such as data validation and HTTP clients are more central than well-known generative AI packages. In June 2026, `pydantic` ranks 1st by PageRank, `openai` 17th, and `transformers` 30th of 265. No other seed package directly depends on `langchain`.
+- The share for `httpx` rose while `requests` fell.
+- PageRank alone can mislead: `autogen-core` ranks around 10th with a single dependent, `autogen-agentchat`, because a package with few dependencies passes its whole score to them.
+
+Only dependencies leaving the 50 seed packages were collected, so this is not centrality across all of PyPI.
+
 ## Key Outputs
 
 - 50 package-profile rows
@@ -124,6 +142,9 @@ graph construction, and visual inspection of published centrality and
 structural-similarity results. The original collection, cleaning, full
 code-structure parsing, and historical presentation pipelines are not included,
 so the complete project cannot be regenerated end to end.
+
+`python -m unittest discover -s tests` recomputes the published PageRank
+(unweighted) and degrees from the public edges and compares them.
 
 ## Public Files
 
