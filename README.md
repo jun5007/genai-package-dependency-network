@@ -56,6 +56,19 @@ Project documents describe collection through the official PyPI metadata API. Th
 
 ## Methods
 
+```mermaid
+flowchart LR
+  subgraph S1["Original team work · code not public"]
+    A["PyPI metadata"] --> B["Dependencies and versions"]
+    B --> C["Centrality, community, similarity"]
+  end
+  subgraph S2["Runnable in this repository"]
+    D["6 public CSV files"] --> E["Rebuild dependency graphs"]
+    D --> F["Plot published metrics"]
+  end
+  C --> D
+```
+
 - PyPI metadata collection
 - Dependency-edge parsing
 - Snapshot-based version comparison
